@@ -1,0 +1,10 @@
+{
+  "name": "ArdhiLab",
+  "short_name": "ArdhiLab",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#101b1b",
+  "theme_color": "#101b1b",
+  "description": "Offline-first soil diagnostics and farm input planning.",
+  "orientation": "any"
+}
