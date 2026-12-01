@@ -36,7 +36,7 @@ class SoilEngine {
     if(yieldTPerHa<=0||areaHa<=0)throw ArgumentError('Yield target and plot area must be positive.');
     const c=<String,List<double>>{'Maize':[22,9,18],'Beans':[35,7,20],'Potatoes':[5,1.2,7],'Kale / Sukuma Wiki':[4.5,.8,4.5],'Tea / Coffee':[18,3,8]};
     final v=c[crop]??c['Maize']!;
-    double net(double coeff,double credit)=>math.max(0,coeff*yieldTPerHa-math.max(0,credit));
+    double net(double coeff,double credit)=>math.max(0.0,coeff*yieldTPerHa-math.max(0.0,credit)).toDouble();
     return NutrientPlan(n:net(v[0],nCredit)*areaHa,p2o5:net(v[1],pCredit)*areaHa,k2o:net(v[2],kCredit)*areaHa,areaHa:areaHa);
   }
 }
